@@ -1,0 +1,7 @@
+{
+  "name": "PhonicsFun Studio",
+  "description": "An interactive video learning platform for children. Create AI-generated video lessons or upload your own, then add interactive phonics quizzes with a kid-friendly player.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
